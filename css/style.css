@@ -41,6 +41,7 @@ p {
 .dog img{
     width:250px;
     height:250px;
-    border: 10px;
-    background-color: brown;
+    border: 40px;
+    padding: 20px;
+    background-color: rgb(165, 138, 42);
 }

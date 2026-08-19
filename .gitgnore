@@ -1,0 +1,6 @@
+#Ignorar as pastas abaixo
+uploads/
+
+#Ignorar arquivos temporarios
+*.temp
+*.log

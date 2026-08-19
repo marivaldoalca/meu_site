@@ -1,0 +1,46 @@
+/* Reset básico de margens e configuração de box-sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilos para o corpo da página */
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333333;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Estilo do título principal */
+h1 {
+    color: #1a365d;
+    font-size: 2.5rem;
+    margin-bottom: 12px;
+    letter-spacing: -0.5px;
+}
+
+/* Estilo do parágrafo de boas-vindas */
+p {
+    color: #4a5568;
+    font-size: 1.25rem;
+    background-color: #ffffff;
+    padding: 16px 28px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    border-left: 4px solid #3182ce;
+}
+
+.dog img{
+    width:250px;
+    height:250px;
+    border: 10px;
+    background-color: brown;
+}
